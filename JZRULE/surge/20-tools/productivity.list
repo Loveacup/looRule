@@ -1,24 +1,27 @@
 # NAME: JZRULE Productivity Tools
-# UPDATED: 2026-07-01
+# UPDATED: 2026-12-26
 # POLICY: 🧰 生产力工具
+# NOTE: production L597-607 SaaS domains + typeless added; AI-selected / 3d-printing / Anthropic-owned dedup entries removed.
 
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,lovart.ai
+DOMAIN-SUFFIX,lexmount.com
+DOMAIN-SUFFIX,you.com
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion-static.com
+DOMAIN-SUFFIX,linear.app
+DOMAIN-SUFFIX,figma.com
+DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,vercel.app
+DOMAIN-SUFFIX,supabase.com
+DOMAIN-SUFFIX,supabase.co
+DOMAIN-SUFFIX,typeless.com
+DOMAIN-SUFFIX,typeless-static.com
 DOMAIN-SUFFIX,gamma.app
-DOMAIN-SUFFIX,browser-intake-datadoghq.com
-DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,honeycomb.io
 DOMAIN-SUFFIX,isnssdk.com
-DOMAIN-SUFFIX,tripo3d.ai
-DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,tello.com
-
-
-# MIGRATED-FROM: JZRULE/surge/30-region/us.list and 90-temp/custom-gfw.list
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,raycast.com
-DOMAIN-SUFFIX,manus.im
-DOMAIN-SUFFIX,printables.com
 DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,brave.com
 DOMAIN-SUFFIX,typeform.com
@@ -33,4 +36,3 @@ DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,slackcertified.com
 DOMAIN-SUFFIX,slackdemo.com
 DOMAIN-SUFFIX,slackhq.com
-DOMAIN-SUFFIX,cherry-ai.com

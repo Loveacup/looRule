@@ -1,0 +1,25 @@
+# NAME: JZRULE Anti-Leak (WebRTC/STUN)
+# UPDATED: 2026-12-26
+# POLICY: REJECT
+# SCOPE: precise public STUN hostnames only; no broad keyword matching.
+
+DOMAIN,stun.l.google.com
+DOMAIN,stun1.l.google.com
+DOMAIN,stun2.l.google.com
+DOMAIN,stun3.l.google.com
+DOMAIN,stun4.l.google.com
+DOMAIN,global.stun.twilio.com
+DOMAIN,stun.cloudflare.com
+DOMAIN,stun.services.mozilla.com
+DOMAIN,stun.stunprotocol.org
+DOMAIN,stun.nextcloud.com
+DOMAIN,stun.sipgate.net
+DOMAIN,stun.ekiga.net
+DOMAIN,stun.voipstunt.com
+DOMAIN,stun.counterpath.com
+DOMAIN,stun.xten.com
+DOMAIN,stun.ideasip.com
+DOMAIN,stun.schlund.de
+DOMAIN,stun.voiparound.com
+DOMAIN,stun.voipbuster.com
+DOMAIN,stun.voxgratia.org

@@ -1,0 +1,25 @@
+# NAME: JZRULE Media Extra
+# SOURCE: production Naixi_Anytls_Mine.conf L436/L612/L742-761 (2026-12-26)
+# POLICY: 🌍 国外媒体
+
+DOMAIN-SUFFIX,ground.news
+DOMAIN-SUFFIX,substack.com
+DOMAIN-SUFFIX,substackcdn.com
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,huangguoai.pages.dev
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,huangguo.app
+DOMAIN-SUFFIX,bnghgs.cn
+DOMAIN-SUFFIX,aluxvl.cn
+DOMAIN-SUFFIX,eisees.com
+DOMAIN-SUFFIX,bustvg.cn
+DOMAIN-SUFFIX,pmnupfpdj.cc
+DOMAIN-SUFFIX,sugkkcrg.cc
+DOMAIN-SUFFIX,hgai62.com
+DOMAIN-SUFFIX,huangguon.cn
+DOMAIN-SUFFIX,huangguoai.ai
+DOMAIN-SUFFIX,huangguoai.me
+DOMAIN-SUFFIX,vsfqjdva.cc
+DOMAIN-SUFFIX,drleao.cn
+DOMAIN-SUFFIX,hzjvlo.cn
+DOMAIN-SUFFIX,xxbgwypx.cc

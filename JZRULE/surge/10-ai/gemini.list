@@ -1,9 +1,37 @@
 # NAME: JZRULE Gemini Strict
-# UPDATED: 2026-07-11
+# UPDATED: 2026-12-26
 # POLICY: ❇️ Gemini
-# SCOPE: Gemini / AI Studio / Generative Language API.
+# SCOPE: original + production Gemini/AI Studio/NotebookLM/Antigravity/Firebase Studio/IDX/CloudCode inline rules. Google ads/telemetry 20 domains and broad Google package roots (goog, pkg.dev) live in 40-app/google-unified.list; dl.google.com moved there as well.
 
-DOMAIN,gemini.google.com
-DOMAIN,aistudio.google.com
-DOMAIN,generativelanguage.googleapis.com
-DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-KEYWORD,antigravity
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN-WILDCARD,daily-cloudcode-pa*.googleapis.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,jules.google.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,firebase.studio
+DOMAIN-SUFFIX,idx.dev
+DOMAIN-SUFFIX,projectidx.dev

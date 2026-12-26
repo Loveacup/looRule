@@ -1,0 +1,27 @@
+# NAME: JZRULE 3D Printing
+# SOURCE: production Naixi_Anytls_Mine.conf L571-594 (2026-12-26)
+# POLICY: 🖨️ 3d打印
+
+DOMAIN-SUFFIX,makerworld.com
+DOMAIN-SUFFIX,printables.com
+DOMAIN-SUFFIX,thingiverse.com
+DOMAIN-SUFFIX,thangs.com
+DOMAIN-SUFFIX,cults3d.com
+DOMAIN-SUFFIX,myminifactory.com
+DOMAIN-SUFFIX,makeronline.com
+DOMAIN-SUFFIX,cgtrader.com
+DOMAIN-SUFFIX,free3d.com
+DOMAIN-SUFFIX,grabcad.com
+DOMAIN-SUFFIX,pinshape.com
+DOMAIN-SUFFIX,toymakr3d.com
+DOMAIN-SUFFIX,onshape.com
+DOMAIN-SUFFIX,tinkercad.com
+DOMAIN-SUFFIX,snapframes.app
+DOMAIN-SUFFIX,map2model.com
+DOMAIN-SUFFIX,meshy.ai
+DOMAIN-SUFFIX,tripo3d.ai
+DOMAIN-SUFFIX,hyper3d.ai
+DOMAIN-SUFFIX,hitem3d.ai
+DOMAIN,theamusing.github.io
+DOMAIN,makerworld.bblmw.com
+DOMAIN,public-cdn.bblmw.com

@@ -1,0 +1,10 @@
+# NAME: JZRULE PayPal
+# SOURCE: production Naixi_Anytls_Mine.conf L400-405 (2026-12-26)
+# POLICY: 💳 PayPal
+
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,paypal.me
+DOMAIN-SUFFIX,braintreegateway.com
+DOMAIN-SUFFIX,braintree-api.com
+DOMAIN-SUFFIX,braintreepayments.com

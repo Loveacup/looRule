@@ -1,7 +1,8 @@
 # NAME: JZRULE Dev Tools
-# UPDATED: 2026-07-01
+# UPDATED: 2026-12-26
 # POLICY: 🚀 手动选择1 or future DevTools
 
+# FOLLOW-UP: GitHub legacy/owned properties gap closure from legacy-upstream/GitHub.list (2026-12-26)
 DOMAIN,nxonearth.com
 DOMAIN-SUFFIX,1password.com
 
@@ -12,3 +13,9 @@ DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,astral.sh
 DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,pythonhosted.org
+
+# FOLLOW-UP GAP CLOSURE (2026-12-26): legacy-upstream/GitHub.list official/core residual domains
+DOMAIN-SUFFIX,atom.io
+DOMAIN-SUFFIX,dependabot.com
+DOMAIN-SUFFIX,myoctocat.com
+DOMAIN-SUFFIX,opensource.guide

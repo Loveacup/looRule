@@ -1,0 +1,29 @@
+# NAME: JZRULE Google Unified
+# UPDATED: 2026-12-26
+# POLICY: 📢 Google
+# SOURCE: 2026-12-08 Google unified routing decision; 20 ads/telemetry domains formerly misplaced under Gemini plus dl.google.com.
+# NOTE: 23 effective rules: 20 Google ads/telemetry domains + dl.google.com + goog + pkg.dev. Intentionally no shared third-party infrastructure and no broad google keyword.
+
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,csi.gstatic.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,ads.google.com
+DOMAIN-SUFFIX,adservice.google.com
+DOMAIN-SUFFIX,adwords.google.com
+DOMAIN-SUFFIX,adwords.l.google.com
+DOMAIN-SUFFIX,googlecommerce.com
+DOMAIN-SUFFIX,googletraveladservices.com
+DOMAIN-SUFFIX,mobileads.google.com
+DOMAIN-SUFFIX,pagead.google.com
+DOMAIN-SUFFIX,pagead.l.google.com
+DOMAIN-SUFFIX,pagead-tpc.l.google.com
+DOMAIN-SUFFIX,afd.l.google.com
+DOMAIN-SUFFIX,googleadsserving.cn
+DOMAIN-SUFFIX,badad.googleplex.com
+DOMAIN,dl.google.com
+DOMAIN-SUFFIX,goog
+DOMAIN-SUFFIX,pkg.dev

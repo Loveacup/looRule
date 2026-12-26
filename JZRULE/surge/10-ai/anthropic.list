@@ -1,15 +1,23 @@
 # NAME: JZRULE Anthropic Strict
-# UPDATED: 2026-07-11
+# UPDATED: 2026-12-26
 # POLICY: ✴️ Anthropic
-# SCOPE: Claude / Claude Code / Anthropic API and strict telemetry.
+# SCOPE: original rules + production inline Anthropic domains/IPs + xiaolai/anthropic-claude-surge-rules-set (2026-04-14); 160.79.104.0/21 supersedes /23; shared generic Datadog and third-party roots are excluded, with official exact browser-intake-us5-datadoghq.com telemetry host retained; shared Google storage host intentionally excluded.
 
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
-
-# Claude Code / OTel observability backend: intentionally broad.
-DOMAIN-SUFFIX,datadoghq.com
-DOMAIN-SUFFIX,datadoghq.eu
-DOMAIN-SUFFIX,ddog-gov.com
-DOMAIN-SUFFIX,datadog.com
-DOMAIN-SUFFIX,datadoghq-browser-agent.com
-DOMAIN-SUFFIX,browser-intake-datadoghq.com
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
+DOMAIN,downloads.claude.ai
+DOMAIN,browser-intake-us5-datadoghq.com
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
+IP-CIDR6,2607:6bc0::/48,no-resolve

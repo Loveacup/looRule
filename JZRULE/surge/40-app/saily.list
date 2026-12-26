@@ -1,0 +1,7 @@
+# NAME: JZRULE Saily
+# SOURCE: production Naixi_Anytls_Mine.conf L407-409 (2026-12-26)
+# POLICY: 📱 Saily
+
+DOMAIN-SUFFIX,saily.com
+DOMAIN-SUFFIX,saily.app
+DOMAIN-SUFFIX,nordaccount.com

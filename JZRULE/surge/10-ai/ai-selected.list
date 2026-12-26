@@ -1,0 +1,47 @@
+# NAME: JZRULE AI Selected
+# UPDATED: 2026-12-26
+# POLICY: ✴️ Ai
+# SCOPE: production L465-588 selected AI inline domains, consolidated (HuggingFace weight-download domains stay in a prior dedicated group).
+# 1A: the two Orca service domains are intentionally kept inline in the Surge profile targeting "🌏 自动 · 亚洲", not in this list.
+
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kiro.aws.dev
+DOMAIN,q.us-east-1.amazonaws.com
+DOMAIN,q.eu-central-1.amazonaws.com
+DOMAIN-SUFFIX,lovart.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,cherry-ai.com
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net
+DOMAIN-SUFFIX,jetbrains.ai
+DOMAIN-SUFFIX,ai.azure.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,copilot.github.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN-SUFFIX,api.individual.githubcopilot.com
+DOMAIN,api.together.xyz
+DOMAIN,sydney.bing.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,elevenlabs.io

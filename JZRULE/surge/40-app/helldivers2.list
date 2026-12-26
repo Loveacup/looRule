@@ -1,10 +1,20 @@
 # NAME: JZRULE Helldivers 2
-# UPDATED: 2026-09-07
+# UPDATED: 2026-12-26
 # POLICY: 🎮 Steam
 # User-provided domain scope; shared cloud suffixes also cover other applications.
 # steamserver.net is intentionally excluded: the earlier direct.list keeps it DIRECT.
+# FOLLOW-UP: Steam/Valve/CDN gap closure from legacy-upstream/Steam.list (2026-12-26); piracy mirror steamunlocked.net intentionally excluded
 DOMAIN-WILDCARD,*.thehelldiversgame.com
 DOMAIN-WILDCARD,*.playfabapi.com
 DOMAIN-SUFFIX,cloudapp.azure.com
 DOMAIN-SUFFIX,mgr.gameguard.co.kr
 DOMAIN-SUFFIX,service.signalr.net
+
+# FOLLOW-UP GAP CLOSURE (2026-12-26): legacy-upstream/Steam.list official/core residual domains
+DOMAIN-SUFFIX,csgo.wmsj.cn
+DOMAIN-SUFFIX,dota2.com
+DOMAIN-SUFFIX,dota2.wmsj.cn
+DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net
+DOMAIN-SUFFIX,steam.cdn.on.net
+DOMAIN-SUFFIX,valve.net
+DOMAIN-SUFFIX,wmsjsteam.com
