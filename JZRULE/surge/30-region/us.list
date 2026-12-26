@@ -1,11 +1,14 @@
 # NAME: JZRULE North America
-# UPDATED: 2026-07-01
-# POLICY: 🌎 北美核心
+# UPDATED: 2026-12-27
+# POLICY: 🌎 自动 · 北美
 #
 # Regional / North-America-specific exceptions only.
 # Generic productivity and developer tools were moved to 20-tools/productivity.list
 # or 20-dev/devtools.list on 2026-07-01.
 
+# Item 1026: TikHub
+DOMAIN-SUFFIX,tikhub.io
+DOMAIN-SUFFIX,tikhub.dev
 DOMAIN-SUFFIX,tktn.be
 
 # MIGRATED-FROM: CustomUnitedStates.list
